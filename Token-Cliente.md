@@ -20,3 +20,13 @@ Formato del token que debe generar el cliente API para autorizar
 > **"pas"**: encriptar to base64 crypto usando AES, para desarrollo es "dev"
 
 > **"usr"**: usuario que se loguea, para desarrollo es "dev"
+
+### Verify Signature
+
+    HMACSHA256(
+      base64UrlEncode(header) + "." +
+      base64UrlEncode(payload),
+      1210
+    ) secret base64 encoded
+
+> **Firma:** para desarrollo 1210
