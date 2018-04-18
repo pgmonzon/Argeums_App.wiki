@@ -48,3 +48,13 @@ Devuelve el token con el cual operar y el menú habilitado para el usuario.
           }
         ]
       }
+
+### Respuesta ERROR:
+* **Status:** 400 Bad Request / 500 Internal Server Error
+* **JSON:**
+
+      {
+        "estado": "ERROR",
+        "valor": "ValidarTokenCliente",
+        "mensaje": "INVALID_PARAMS: El clienteAPI no existe"
+      }
