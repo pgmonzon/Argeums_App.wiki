@@ -15,6 +15,8 @@ Formato del token que debe generar el cliente API para autorizar
       "usr": "dev"
     }
 
-> "iat": fecha y hora actual
-> "pas": 
-> "usr": usuario que se loguea para desarrollo es "dev"
+> **"iat"**: fecha y hora actual
+
+> **"pas"**: encriptar to base64 crypto usando AES, para desarrollo es "dev"
+
+> **"usr"**: usuario que se loguea, para desarrollo es "dev"
