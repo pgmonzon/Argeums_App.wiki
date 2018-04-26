@@ -6,47 +6,20 @@ Devuelve el token del cliente para el método autorizar.
 * **Vacío** 
 ### Body:
 * **JSON:**
+
       {
-        "usuario": "patricio",
-	"clave": "laser",
-	"audience": "yangee_desarrollo"
+        "usuario": "dev",
+        "clave": "dev",
+        "audience": "app_desarrollo"
       }
+
 ## Respuestas
 ### Respuesta OK:
 * **Status:** 200 OK
 * **JSON:**
 
       {
-        "token": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaWQiOiI1YWQ3NGRmNDc4ZGNlZjBiODQ5MGUzMDMiLCJjbHQiOiJhcHBfZGVzYXJyb2xsbyIsImVpZCI6IjVhZDc0OTM2NzhkY2VmMGI4NDkwZTMwMSIsImV4cCI6MTUzMDA2MDA4MywiaWF0IjoxNTI0MDYwMDgzLCJyYmMiOiJ6dzhhMW9IVmRLTklDMlMybENaUmQzakFNZz09IiwidWlkIjoiNWFkNzQ4YjJjZjFlOGMwMzEyOTIwZThhIiwidXNyIjoiZGV2In0.OssL_rcVl0-IiG6TdbEeIBUcUspNxs7pVhoNfvND5ZqAZjGLDqgANnlxo3yWHhq9AA6RbjmoK6D-aksZMPKEf9vKki-C3Oi4yi_etni59q5f5gqvfy1L0-k7Wqi9aRMxrisvlsLjAR4qzBra7JnKcNGR0Owow8sVvePLgXJXllA",
-        "logo": "orbit.jpg",
-        "usuario": "Desarrollo Aplicación",
-        "menu": [
-          {
-              "opcion": "Seguridad",
-              "sub": [
-                  {
-                      "opcion": "Usuarios"
-                  },
-                  {
-                      "opcion": "Roles"
-                  }
-              ]
-          },
-          {
-              "opcion": "Proveedores",
-              "sub": [
-                  {
-                      "opcion": "Tipo Unidades"
-                  },
-                  {
-                      "opcion": "Unidades"
-                  },
-                  {
-                      "opcion": "Choferes"
-                  }
-              ]
-          }
-        ]
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE1MjQ3NzYwOTEsInBhcyI6IkR1dmJocFh5TGpzM0dwSExobHRxZm9pZGdBPT0iLCJ1c3IiOiJkZXYifQ.4kAGAXfJi9fpSFcC2Fh_LCcBkec-hmor6pe82PWH3R0",
       }
 
 ### Respuesta ERROR:
@@ -55,6 +28,6 @@ Devuelve el token del cliente para el método autorizar.
 
       {
         "estado": "ERROR",
-        "valor": "ValidarTokenCliente",
-        "mensaje": "INVALID_PARAMS: El clienteAPI no existe"
+        "valor": "Campos obligatorios en vacío",
+        "mensaje": "INVALID_PARAMS: Usuario, clave y audience no pueden estar vacíos"
       }
