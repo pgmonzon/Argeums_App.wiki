@@ -7,7 +7,7 @@ Devuelve el token con el cual operar y el menú habilitado para el usuario.
 
     > Token generado de acuerdo a lo especificado en [Formato Token](https://github.com/pgmonzon/Argeums_App/wiki/FormatoToken)
 
-    > Puede generar el token con el método [TokenCliente](https://github.com/pgmonzon/Argeums_App/wiki/Tokencliente)
+    > Puede generar el token con el método [TokenCliente](https://github.com/pgmonzon/Argeums_App/wiki/TokenCliente)
 * **API_ClienteID:** Cliente de la API
 
     > Para el ambiente de desarrollo utilizar "app_desarrollo"
