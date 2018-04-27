@@ -30,29 +30,25 @@ Devuelve el token con el cual operar y el menú habilitado para el usuario.
         "usuario": "Desarrollo Aplicación",
         "menu": [
           {
-              "opcion": "Seguridad",
-              "sub": [
-                  {
-                      "opcion": "Usuarios"
-                  },
-                  {
-                      "opcion": "Roles"
-                  }
-              ]
+            "path": "/seguridad",
+            "type": "sub",
+            "title": "Seguridad",
+            "icontype": "dashboard",
+            "collapse": "seguridad",
+            "children": [
+              {
+                "path": "usuarios",
+                "title": "Usuarios",
+                "ab": "US"
+              }
+            ]
           },
           {
-              "opcion": "Proveedores",
-              "sub": [
-                  {
-                      "opcion": "Tipo Unidades"
-                  },
-                  {
-                      "opcion": "Unidades"
-                  },
-                  {
-                      "opcion": "Choferes"
-                  }
-              ]
+            "path": "/varios",
+            "type": "link",
+            "title": "Varios",
+            "icontype": "apps",
+            "collapse": ""
           }
         ]
       }
