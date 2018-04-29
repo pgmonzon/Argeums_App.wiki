@@ -13,7 +13,7 @@ Borra los tipos de unidades.
 
 ## Respuestas
 ### Respuesta OK:
-* **Status:** 200 OK
+* **Status:** 202 ACCEPTED
 * **JSON:**
 
       {
