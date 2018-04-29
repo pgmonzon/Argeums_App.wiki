@@ -17,7 +17,7 @@ Crea nuevos tipos de unidades.
 
 ## Respuestas
 ### Respuesta OK:
-* **Status:** 200 OK
+* **Status:** 201 CREATED
 * **JSON:**
 
       {
