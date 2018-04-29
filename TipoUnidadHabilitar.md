@@ -19,7 +19,7 @@ Habilita los tipos de unidades.
       {
         "estado": "OK",
         "valor": "Semi Remolque modificado",
-        "mensaje": "Recuperaste Semi Remolque modificado"
+        "mensaje": "Habilitaste Semi Remolque modificado"
       }
 
 ### Respuesta ERROR:
