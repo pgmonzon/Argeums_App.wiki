@@ -5,7 +5,7 @@ Trae los tipo de unidad que cumplen con el filtro del body.
 
 > {limite} es la cantidad de documentos que devuelve, para traer todos poner "9999"
 
-### Método: GET
+### Método: POST
 ### Headers:
 * **Authorization:** eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE1MjQwNTk3NTYsInBhcyI6IkxJTHJUZnR3TC11ZkJITk4tbUlKZWpfUW1RPT0iLCJ1c3IiOiJkZXYifQ.H63e3TxsL5FCZsb0Rpayjjy4ueW2Gzwhw1L5iufk9Bw 
 
