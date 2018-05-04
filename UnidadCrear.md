@@ -11,7 +11,7 @@ Crea nuevas unidades.
 * **JSON:** 
 
       {
-        "unidad": "KPN 196",
+        "unidad": "KPN 198",
         "vtv": "2018-05-05T20:03:21.567Z",
         "ruta": "2018-05-06T20:03:21.567Z",
         "poliza": "2018-05-15T20:03:21.567Z",
@@ -27,8 +27,8 @@ Crea nuevas unidades.
 
       {
         "estado": "OK",
-        "valor": "KPN 196",
-        "mensaje": "Agregaste KPN 196"
+        "valor": "KPN 198",
+        "mensaje": "Agregaste KPN 198"
       }
 
 ### Respuesta ERROR:
@@ -38,5 +38,5 @@ Crea nuevas unidades.
       {
         "estado": "ERROR",
         "valor": "Buscar",
-        "mensaje": "INVALID_PARAMS: KPN 196 ya existe"
+        "mensaje": "INVALID_PARAMS: KPN 198 ya existe"
       }
