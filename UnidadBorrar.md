@@ -18,8 +18,8 @@ Borra las unidades.
 
       {
         "estado": "OK",
-        "valor": "KPN 196",
-        "mensaje": "Borraste KPN 196"
+        "valor": "KPN 198",
+        "mensaje": "Borraste KPN 198"
       }
 
 ### Respuesta ERROR:
