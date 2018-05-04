@@ -3,3 +3,5 @@
 ### [Autorizar](https://github.com/pgmonzon/Argeums_App/wiki/Autorizar)
 ### [TipoUnidad](https://github.com/pgmonzon/Argeums_App/wiki/TipoUnidad)
 ### [Categoria](https://github.com/pgmonzon/Argeums_App/wiki/Categoria)
+### [BasicoSindicato](https://github.com/pgmonzon/Argeums_App/wiki/BasicoSindicato)
+### [CuentaGasto](https://github.com/pgmonzon/Argeums_App/wiki/CuentaGasto)
