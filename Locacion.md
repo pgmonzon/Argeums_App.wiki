@@ -7,7 +7,7 @@ Contiene todos los servicios para el ABM
   > Guardar
 * [/locacion/{docID}](https://github.com/pgmonzon/Argeums_App/wiki/LocacionBorrar)
   > Borrar
-* [/locacion/{docID}](https://github.com/pgmonzon/Argeums_App/wiki/LocacionRecuperar)
+* [/locacionRecuperar/{docID}](https://github.com/pgmonzon/Argeums_App/wiki/LocacionRecuperar)
   > Recuperar
 * [/locacionHabilitar/{docID}](https://github.com/pgmonzon/Argeums_App/wiki/LocacionHabilitar)
   > Habilitar
