@@ -12,66 +12,67 @@ Crea nuevos clientes.
 
       {
         "cliente": "Cliente 01",
-	"activo": true,
-	"contactos": [
-		{
-		  "nombre": "Alberto Perez",
-		  "cargo": "Gte.Logística",
-		  "telefono": "+54 11 4569-7894"
-		},
-		{
-		  "nombre": "José Gonzalez",
-		  "cargo": "Gte.Pago Proveedores",
-		  "telefono": "+54 11 4569-7894"
-		}
-	],
-	"tarifarios": [
-		{
-		  "tarifario": "Tarifas por kilometraje",
-		  "tipo": "kilometraje",
-		  "tipoUnidad_id": "111111111111111111111111",
-		  "importe": 74.87,
-		  "vigenteDesde": "2018-01-01T20:03:21.567Z",
-		  "vigenteHasta": "2038-01-01T20:03:21.567Z",
-		  "activo": true
-		},
-		{
-		  "tarifario": "Tarifas por kilometraje por tipo de unidad",
-		  "tipo": "kilometraje",
-		  "tipoUnidad_id": "5ae9fe86bbffc50f500237dc",
-		  "importe": 74.87,
-		  "vigenteDesde": "2018-01-01T20:03:21.567Z",
-		  "vigenteHasta": "2038-01-01T20:03:21.567Z",
-		  "activo": true
-		},
-		{
-		  "tarifario": "Tarifas por recorrido",
-		  "tipo": "recorrido",
-		  "tipoUnidad_id": "111111111111111111111111",
-		  "importe": 2870.46,
-		  "vigenteDesde": "2018-01-01T20:03:21.567Z",
-		  "vigenteHasta": "2038-01-01T20:03:21.567Z",
-		  "activo": true,
-		  "recorrido": [
-				{
-				  "locacion_id": "5af1b5a7bbffc520fc7e31c4"
-				},
-				{
-				  "locacion_id": "5af0999fbbffc504289f7859"
-				}
-			]
-		},
-		{
-		  "tarifario": "Tarifas por rango kilometraje",
-		  "tipo": "rango kilometraje",
-		  "tipoUnidad_id": "111111111111111111111111",
-		  "importe": 957,
-		  "vigenteDesde": "2018-01-01T20:03:21.567Z",
-		  "vigenteHasta": "2038-01-01T20:03:21.567Z",
-		  "kmDesde": 0,
-		  "kmHasta": 1000,
-		  "activo": true
-		}	]	
+        "activo": true,
+        "contactos": [
+          {
+            "nombre": "Alberto Perez",
+            "cargo": "Gte.Logística",
+            "telefono": "+54 11 4569-7894"
+          },
+          {
+            "nombre": "José Gonzalez",
+            "cargo": "Gte.Pago Proveedores",
+            "telefono": "+54 11 4569-7894"
+          }
+        ],
+        "tarifarios": [
+          {
+            "tarifario": "Tarifas por kilometraje",
+            "tipo": "kilometraje",
+            "tipoUnidad_id": "111111111111111111111111",
+            "importe": 74.87,
+            "vigenteDesde": "2018-01-01T20:03:21.567Z",
+            "vigenteHasta": "2038-01-01T20:03:21.567Z",
+            "activo": true
+          },
+          {
+            "tarifario": "Tarifas por kilometraje por tipo de unidad",
+            "tipo": "kilometraje",
+            "tipoUnidad_id": "5ae9fe86bbffc50f500237dc",
+            "importe": 74.87,
+            "vigenteDesde": "2018-01-01T20:03:21.567Z",
+            "vigenteHasta": "2038-01-01T20:03:21.567Z",
+            "activo": true
+          },
+          {
+            "tarifario": "Tarifas por recorrido",
+            "tipo": "recorrido",
+            "tipoUnidad_id": "111111111111111111111111",
+            "importe": 2870.46,
+            "vigenteDesde": "2018-01-01T20:03:21.567Z",
+            "vigenteHasta": "2038-01-01T20:03:21.567Z",
+            "activo": true,
+            "recorrido": [
+              {
+                "locacion_id": "5af1b5a7bbffc520fc7e31c4"
+              },
+              {
+                "locacion_id": "5af0999fbbffc504289f7859"
+              }
+            ]
+          },
+          {
+            "tarifario": "Tarifas por rango kilometraje",
+            "tipo": "rango kilometraje",
+            "tipoUnidad_id": "111111111111111111111111",
+            "importe": 957,
+            "vigenteDesde": "2018-01-01T20:03:21.567Z",
+            "vigenteHasta": "2038-01-01T20:03:21.567Z",
+            "kmDesde": 0,
+            "kmHasta": 1000,
+            "activo": true
+          }
+        ]	
       }
 
 ## Respuestas
