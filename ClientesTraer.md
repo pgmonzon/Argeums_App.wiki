@@ -1,6 +1,6 @@
 Trae los clientes que cumplen con el filtro del body.
 ## Llamada
-### URI: "http://68.66.207.67:3113/clientes /{orden}/{limite}"
+### URI: "http://68.66.207.67:3113/clientes/{orden}/{limite}"
 > {orden} es el campo por el cual devuelve ordenado. Precedido del signo "-" lo devuelve en orden decreciente. Por ejemplo: "tipo_unidad" devuelve en orden creciente, "-tipo_unidad" devuelve en orden decreciente
 
 > {limite} es la cantidad de documentos que devuelve, para traer todos poner "9999"
