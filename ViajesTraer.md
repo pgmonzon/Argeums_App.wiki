@@ -1,6 +1,6 @@
 Trae los viajes que cumplen con el filtro.
 ## Llamada
-### URI: "http://68.66.207.67:3113//viajes/{ano}/{mes}/{dia}"
+### URI: "http://68.66.207.67:3113/viajes/{ano}/{mes}/{dia}"
 > {ano} el año
 
 > {mes} el mes
