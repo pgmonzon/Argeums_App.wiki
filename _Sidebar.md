@@ -10,3 +10,4 @@
 ### [Locacion](https://github.com/pgmonzon/Argeums_App/wiki/Locacion)
 ### [Cliente](https://github.com/pgmonzon/Argeums_App/wiki/Cliente)
 ### [Transportista](https://github.com/pgmonzon/Argeums_App/wiki/Transportista)
+### [Viaje](https://github.com/pgmonzon/Argeums_App/wiki/Viaje)
