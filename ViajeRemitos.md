@@ -1,0 +1,36 @@
+Marca la recpción de los remitos.
+## Llamada
+### URI: "http://68.66.207.67:3113/viajeRemitos/{docID}"
+> {docID} es el "_id" del documento
+
+### Método: POST
+### Headers:
+* **Authorization:** eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE1MjQwNTk3NTYsInBhcyI6IkxJTHJUZnR3TC11ZkJITk4tbUlKZWpfUW1RPT0iLCJ1c3IiOiJkZXYifQ.H63e3TxsL5FCZsb0Rpayjjy4ueW2Gzwhw1L5iufk9Bw 
+
+    > Token devuelto por el método [/autorizar](https://github.com/pgmonzon/Argeums_App/wiki/Autorizar)
+
+### Body:
+* **JSON:**
+
+      vacío
+
+## Respuestas
+### Respuesta OK:
+* **Status:** 202 Accepted
+* **JSON:**
+
+      {
+        "estado": "OK",
+        "valor": "Recibiste los remitos",
+        "mensaje": "Recibiste los remitos"
+      }
+
+### Respuesta ERROR:
+* **Status:** 400 Bad Request / 500 Internal Server Error
+* **JSON:**
+
+      {
+        "estado": "ERROR",
+        "valor": "Modificar",
+        "mensaje": "El viaje está bloqueado"
+      }
