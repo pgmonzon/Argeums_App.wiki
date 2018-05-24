@@ -13,6 +13,10 @@ Crea nuevo personal.
       {
         "apellido": "García Monzón",
         "nombre": "Patricio",
+        "celular": "15 4456 8819",
+        "direccion": "Av.Rivadavia 18026, Morón",
+        "latitud": "-38.456465",
+        "longitud": "-58.45681",
         "categoria_id": "5aea593cbbffc51d381de153",
         "propio": true,
         "basicoSindicato_id": "5aeb65edbbffc51e48bb5caf",
@@ -20,6 +24,8 @@ Crea nuevo personal.
         "curso": "2018-05-05T20:03:21.567Z",
         "lnh": "2018-05-06T20:03:21.567Z",
         "registro": "2018-05-15T20:03:21.567Z",
+        "fechaAlta": "0001-01-01T00:00:00Z",
+        "fechaBaja": "0001-01-01T00:00:00Z",
         "activo": true
       }
 
