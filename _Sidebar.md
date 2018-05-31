@@ -12,3 +12,4 @@
 ### [Transportista](https://github.com/pgmonzon/Argeums_App/wiki/Transportista)
 ### [Viaje](https://github.com/pgmonzon/Argeums_App/wiki/Viaje)
 ### [Autorizacion](https://github.com/pgmonzon/Argeums_App/wiki/Autorizacion)
+### [Factura](https://github.com/pgmonzon/Argeums_App/wiki/Factura)
