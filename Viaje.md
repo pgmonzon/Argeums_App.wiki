@@ -15,3 +15,5 @@ Contiene todos los servicios para el ABM
   > Autorizar valor
 * [/viajeAutCosto/{docID}](https://github.com/pgmonzon/Argeums_App/wiki/ViajeAutCosto)
   > Autorizar costo
+* [/viajesFacturar/{docID}](https://github.com/pgmonzon/Argeums_App/wiki/ViajesFacturar)
+  > Viajes pendientes de facturar
