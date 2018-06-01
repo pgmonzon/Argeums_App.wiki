@@ -17,3 +17,5 @@ Contiene todos los servicios para el ABM
   > Autorizar costo
 * [/viajesFacturar/{docID}](https://github.com/pgmonzon/Argeums_App/wiki/ViajesFacturar)
   > Viajes pendientes de facturar
+* [/viajesLiquidar/{docID}](https://github.com/pgmonzon/Argeums_App/wiki/ViajesLiquidar)
+  > Viajes pendientes de liquidar
