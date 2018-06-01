@@ -1,7 +1,7 @@
 Trae los viajes pendientes de facturar de un cliente.
 ## Llamada
 ### URI: "http://68.66.207.67:3113/viajesFacturar/{docID}"
-> {docID} es el "_id" del documento
+> {docID} es el "_id" del cliente
 
 ### Método: POST
 ### Headers:
