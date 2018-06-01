@@ -28,7 +28,7 @@ Trae una liquidación.
         "iva105": 0,
         "iva21": 42,
         "total": 242,
-        "cuentaIngresa": "20004001",
+        "cuentaIngreso": "20004001",
         "viajesLiq": [
           {
             "viaje_id": "5b103c23bbffc5250c5f43d8",
