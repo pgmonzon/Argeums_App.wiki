@@ -31,7 +31,7 @@ Trae una factura.
         "iva105": 0,
         "iva21": 210,
         "total": 1210,
-        "cuentaIngresa": "",
+        "cuentaIngreso": "",
         "viajesFact": [
           {
             "viaje_id": "5b103c23bbffc5250c5f43d8",
