@@ -1,6 +1,6 @@
 Trae los viajes pendientes de liquidar de un transportista.
 ## Llamada
-### URI: "http://68.66.207.67:3113/viajesFacturar/{docID}"
+### URI: "http://68.66.207.67:3113/viajesLiquidar/{docID}"
 > {docID} es el "_id" del transportista
 
 ### Método: POST
