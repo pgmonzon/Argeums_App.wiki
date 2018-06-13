@@ -7,3 +7,5 @@ Contiene todos los servicios para el ABM
   > Trae un documento
 * [/facturas](https://github.com/pgmonzon/Argeums_App/wiki/FacturasTraer)
   > Trae todos los documentos que cumplen con el filtro
+* [/facturaViajes/{docID}](https://github.com/pgmonzon/Argeums_App/wiki/FacturaViajes)
+  > Trae todos los viajes de una factura
