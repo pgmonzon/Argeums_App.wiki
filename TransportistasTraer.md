@@ -29,7 +29,8 @@ Trae los transportistas que cumplen con el filtro del body.
         {
           "id": "5af1e0f4bbffc50e745bddba",
           "transportista": "Transportista01",
-          "mail": "transp@gmail.com"
+          "mail": "transp@gmail.com",
+          "factura": "A",
           "contactos": [
             {
               "nombre": "Alberto Perez",
