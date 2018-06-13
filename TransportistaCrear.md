@@ -12,7 +12,8 @@ Crea nuevos transportistas.
 
       {
         "transportista": "Transportista01",
-        "mail": "transp@gmail.com"
+        "mail": "transp@gmail.com",
+        "factura": "A",
         "activo": true,
         "contactos": [
           {
