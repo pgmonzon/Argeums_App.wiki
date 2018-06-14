@@ -19,6 +19,7 @@ Trae un cliente.
       {
         "id": "5af1e0f4bbffc50e745bddba",
         "cliente": "Cliente 01.",
+        "cuit": "20-15820768-6",
         "contactos": [
           {
             "nombre": "Alberto Perez",
