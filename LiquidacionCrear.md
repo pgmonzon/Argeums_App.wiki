@@ -11,7 +11,6 @@ Crea nuevas liquidaciones.
 * **JSON:** 
 
       {
-        "liquidacion": "1",
         "fecha": "2018-05-21T11:30:00.000Z",
         "transportista_id": "5af61abecf1e8c42087dd03b",
         "transportista": "Transporte Cacho",
