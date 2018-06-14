@@ -12,6 +12,7 @@ Crea nuevos clientes.
 
       {
         "cliente": "Cliente 01",
+        "cuit": "20-15820768-6",
         "activo": true,
         "contactos": [
           {
