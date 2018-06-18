@@ -1,11 +1,6 @@
 Trae los viajes que cumplen con el filtro.
 ## Llamada
-### URI: "http://68.66.207.67:3113/viajes/{ano}/{mes}/{dia}"
-> {ano} el año
-
-> {mes} el mes
-
-> {dia} el día
+### URI: "http://68.66.207.67:3113/viajes"
 
 ### Método: POST
 ### Headers:
@@ -16,7 +11,10 @@ Trae los viajes que cumplen con el filtro.
 ### Body:
 * **JSON:**
 
-      Vacío
+      {
+        "fechaDesde": "2018-05-01T00:00:00.000Z",
+        "fechaHasta": "2018-05-30T23:59:59.000Z"
+      }
 
 ## Respuestas
 ### Respuesta OK:
