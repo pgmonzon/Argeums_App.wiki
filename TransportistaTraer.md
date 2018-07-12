@@ -37,6 +37,7 @@ Trae un transportista.
           {
             "tarifario": "Tarifas por recorrido",
             "tipo": "recorrido",
+            "cliente_id" : "5b215882bbffc52fe0db5f5c",
             "tipoUnidad_id": "111111111111111111111111",
             "vuelta": "2da",
             "tipoServicio": "chofer",
@@ -56,6 +57,7 @@ Trae un transportista.
           {
             "tarifario": "Tarifas por kilometraje",
             "tipo": "kilometraje",
+            "cliente_id" : "5b215882bbffc52fe0db5f5c",
             "tipoUnidad_id": "111111111111111111111111",
             "vuelta": "2da",
             "tipoServicio": "chofer",
@@ -67,6 +69,7 @@ Trae un transportista.
           {
             "tarifario": "Tarifas por kilometraje por tipo de unidad",
             "tipo": "kilometraje",
+            "cliente_id" : "5b215882bbffc52fe0db5f5c",
             "tipoUnidad_id": "5ae9fe86bbffc50f500237dc",
             "vuelta": "2da",
             "tipoServicio": "chofer",
@@ -78,6 +81,7 @@ Trae un transportista.
           {
             "tarifario": "Tarifas por rango kilometraje",
             "tipo": "rango kilometraje",
+            "cliente_id" : "5b215882bbffc52fe0db5f5c",
             "tipoUnidad_id": "111111111111111111111111",
             "vuelta": "2da",
             "tipoServicio": "chofer",
