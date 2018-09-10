@@ -1,6 +1,6 @@
-Trae las categorías que cumplen con el filtro del body.
+Trae las sucursalesque cumplen con el filtro del body.
 ## Llamada
-### URI: "http://68.66.207.67:3113/tipoUnidades/{orden}/{limite}"
+### URI: "http://68.66.207.67:3113/sbrSucursales/{orden}/{limite}"
 > {orden} es el campo por el cual devuelve ordenado. Precedido del signo "-" lo devuelve en orden decreciente. Por ejemplo: "tipo_unidad" devuelve en orden creciente, "-tipo_unidad" devuelve en orden decreciente
 
 > {limite} es la cantidad de documentos que devuelve, para traer todos poner "9999"
@@ -15,7 +15,7 @@ Trae las categorías que cumplen con el filtro del body.
 * **JSON:**
 
       {
-        "categoria": ""
+        "sucursal": ""
       }
 
   > Con el campo vacío devuelve todos los documentos, sino filtra por el valor
@@ -28,21 +28,21 @@ Trae las categorías que cumplen con el filtro del body.
       [
         {
           "id": "5ae62fcbbbffc538c445f749",
-          "categoria": "categoria 01",
+          "sucursal": "Morón Estación",
           "activo": true,
           "borrado": false,
           "timestamp": "2018-04-29T17:49:15.985-03:00"
         },
         {
           "id": "5ae62fbfbbffc538c445f746",
-          "categoria": "categoria 02",
+          "sucursal": "Morón Estación",
           "activo": true,
           "borrado": false,
           "timestamp": "2018-04-29T17:49:03.463-03:00"
         },
         {
           "id": "5ae6259fbbffc538c445f720",
-          "categoria": "categoria 03",
+          "sucursal": "Morón Estación",
           "activo": false,
           "borrado": false,
           "timestamp": "2018-04-29T17:59:34.782-03:00"
