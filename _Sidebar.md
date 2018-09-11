@@ -15,3 +15,4 @@
 ### [Factura](https://github.com/pgmonzon/Argeums_App/wiki/Factura)
 ### [Rendicion](https://github.com/pgmonzon/Argeums_App/wiki/Rendicion)
 ### [SbrSucursal](https://github.com/pgmonzon/Argeums_App/wiki/SbrSucursal)
+### [SbrRubro](https://github.com/pgmonzon/Argeums_App/wiki/SbrRubro)
