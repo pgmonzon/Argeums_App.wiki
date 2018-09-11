@@ -1,19 +1,19 @@
 Contiene todos los servicios para el ABM
 
 ### Métodos
-* [/sbrSucursal](https://github.com/pgmonzon/Argeums_App/wiki/SbrSucursalCrear)
+* [/sbrRubro](https://github.com/pgmonzon/Argeums_App/wiki/SbrRubroCrear)
   > Crear
-* [/sbrSucursal/{docID}](https://github.com/pgmonzon/Argeums_App/wiki/SbrSucursalGuardar)
+* [/sbrRubro/{docID}](https://github.com/pgmonzon/Argeums_App/wiki/SbrRubroGuardar)
   > Guardar
-* [/sbrSucursal/{docID}](https://github.com/pgmonzon/Argeums_App/wiki/SbrSucursalBorrar)
+* [/sbrRubro/{docID}](https://github.com/pgmonzon/Argeums_App/wiki/SbrRubroBorrar)
   > Borrar
-* [/sbrSucursal/{docID}](https://github.com/pgmonzon/Argeums_App/wiki/SbrSucursalRecuperar)
+* [/sbrRubro/{docID}](https://github.com/pgmonzon/Argeums_App/wiki/SbrRubroRecuperar)
   > Recuperar
-* [/sbrSucursalHabilitar/{docID}](https://github.com/pgmonzon/Argeums_App/wiki/SbrSucursalHabilitar)
+* [/sbrRubroHabilitar/{docID}](https://github.com/pgmonzon/Argeums_App/wiki/SbrRubroHabilitar)
   > Habilitar
-* [/sbrSucursalDeshabilitar/{docID}](https://github.com/pgmonzon/Argeums_App/wiki/SbrSucursalDeshabilitar)
+* [/sbrRubroDeshabilitar/{docID}](https://github.com/pgmonzon/Argeums_App/wiki/SbrRubroDeshabilitar)
   > Deshabilitar
-* [/sbrSucursal/{docID}](https://github.com/pgmonzon/Argeums_App/wiki/SbrSucursalTraer)
+* [/sbrRubro/{docID}](https://github.com/pgmonzon/Argeums_App/wiki/SbrRubroTraer)
   > Trae un documento
-* [/sbrSucursales/{orden}/{limite}](https://github.com/pgmonzon/Argeums_App/wiki/SbrSucursalesTraer)
+* [/sbrRubros/{orden}/{limite}](https://github.com/pgmonzon/Argeums_App/wiki/SbrRubrosTraer)
   > Trae todos los documentos que cumplen con el filtro
